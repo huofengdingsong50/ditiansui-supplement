@@ -3,7 +3,7 @@
 **理论阐发、经典命例与六维审盘图谱**  
 阿松 著 · 扩充研习版
 
-[在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
+[在线阅读](https://huofengdingsong50.github.io/ditiansui-supplement/read.html) · [下载 PDF](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/huofengdingsong50/ditiansui-supplement/releases) · [反馈勘误](https://github.com/huofengdingsong50/ditiansui-supplement/issues/new/choose)
 
 <img src="cover.png" width="196" alt="滴天髓补充原稿首页">
 
@@ -31,11 +31,11 @@
 
 ## 版本与下载
 
-当前版本 [v1.1.0](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0) · 2026-12-25 · PDF 534 页 ＋ EPUB 电子书。首发版 [v1.0.0](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0) 及其 [v1.0.0 PDF 下载链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.0.0/ditiansui-supplement.pdf) 继续保留可用。
+当前版本 [v1.1.0](https://github.com/huofengdingsong50/ditiansui-supplement/releases/tag/v1.1.0) · 2026-12-25 · PDF 534 页 ＋ EPUB 电子书。首发版 [v1.0.0](https://github.com/huofengdingsong50/ditiansui-supplement/releases/tag/v1.0.0) 及其 [v1.0.0 PDF 下载链接](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.0.0/ditiansui-supplement.pdf) 继续保留可用。
 
-- **PDF（固定版式）**：保留原书 534 页版式、书签和页码，文件字节与 v1.0.0 完全一致（SHA-256 不变）。仓库 `downloads/ditiansui-supplement.pdf` 与 [Release 下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) 均可直接下载。
+- **PDF（固定版式）**：保留原书 534 页版式、书签和页码，文件字节与 v1.0.0 完全一致（SHA-256 不变）。仓库 `downloads/ditiansui-supplement.pdf` 与 [Release 下载 PDF](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) 均可直接下载。
 - **EPUB（重排电子书，v1.1.0 新增）**：适合手机、平板和各类电子书阅读器自由缩放字号。完整收录理论十卷、附卷三部图谱与原札记附录：916 张干支图谱表格全部重排为自适应屏幕的原生表格，19 条脚注支持上标点击跳转与一键返回，附卷按天干与六旬分组直达并附本组篇目导航，118 处内部跳转链接全部保留，目录附原书 PDF 页码对照。
-  - 下载：[GitHub Release 下载 EPUB](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [仓库内直接下载](downloads/ditiansui-supplement.epub)
+  - 下载：[GitHub Release 下载 EPUB](https://github.com/huofengdingsong50/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [仓库内直接下载](downloads/ditiansui-supplement.epub)
 
 仓库的 Markdown 目录按页收录全书原版（固定版式），由章节入口跳转阅读。PDF 与 EPUB 均完整免费，无需登录即可下载。
 
@@ -152,15 +152,15 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 书末「典籍校读与检索入口」列《滴天髓阐微》《三命通会》等参考文本，并说明电子转录和版本校勘的范围。
 
-推荐引用格式：阿松，《滴天髓补充》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0)。
+推荐引用格式：阿松，《滴天髓补充》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/huofengdingsong50/ditiansui-supplement/releases/tag/v1.1.0)。
 
 ## 作者其他著作
 
-[把日子读成一部《易》](https://github.com/kuyakimtrading-a11y/iching-interpretation)。从乾到未济读完六十四卦，再读通行本《易传》十翼。书中以卦图标明爻位，将古文、白话、校读、今解与原创虚构故事分开，带读者把经传中的位置、时机和边界带回现实判断。
+[把日子读成一部《易》](https://github.com/huofengdingsong50/iching-interpretation)。从乾到未济读完六十四卦，再读通行本《易传》十翼。书中以卦图标明爻位，将古文、白话、校读、今解与原创虚构故事分开，带读者把经传中的位置、时机和边界带回现实判断。
 
 ## 反馈与读者支持
 
-文字、图表和下载问题请提交 [Issues](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)。书中观点和读法可到 [Discussions](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/discussions) 交流。 请注明版本、章节和页码。欢迎用 Star 收藏作品，也可以用 Watch 订阅版本更新。
+文字、图表和下载问题请提交 [Issues](https://github.com/huofengdingsong50/ditiansui-supplement/issues/new/choose)。书中观点和读法可到 [Discussions](https://github.com/huofengdingsong50/ditiansui-supplement/discussions) 交流。 请注明版本、章节和页码。欢迎用 Star 收藏作品，也可以用 Watch 订阅版本更新。
 
 收藏、分享官方链接，或提交有页码的勘误，都是对本书的支持。
 
