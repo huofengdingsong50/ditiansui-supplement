@@ -3,7 +3,7 @@
 **理论阐发、经典命例与六维审盘图谱**  
 曹雪松 著 · 扩充研习版
 
-[在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [免费下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.0.0/ditiansui-supplement.pdf) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
+[在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
 
 <img src="cover.png" width="196" alt="滴天髓补充原稿首页">
 
@@ -21,9 +21,15 @@
 
 ## 版本与下载
 
-当前版本 [v1.0.0](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0) · 2026-12-25 · 534 页。
+当前版本 [v1.1.0](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0) · 2026-12-25 · PDF 534 页 ＋ EPUB 电子书。首发版 [v1.0.0](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0) 及其 [v1.0.0 PDF 下载链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.0.0/ditiansui-supplement.pdf) 继续保留可用。
 
-PDF 保留原书版式、书签和页码。仓库的 Markdown 目录按页收录全书原版，由章节入口跳转阅读。EPUB 暂缓，卦图、图谱、注释与页内引用有待完成跨阅读器的转换核对。
+- **PDF（固定版式）**：保留原书 534 页版式、书签和页码，文件字节与 v1.0.0 完全一致（SHA-256 不变）。仓库 `downloads/ditiansui-supplement.pdf` 与 [Release 下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) 均可直接下载。
+- **EPUB（重排电子书，v1.1.0 新增）**：适合手机、平板和各类电子书阅读器自由缩放字号。完整收录理论十卷、附卷三部图谱与原札记附录：916 张干支图谱表格全部重排为自适应屏幕的原生表格，19 条脚注支持上标点击跳转与一键返回，附卷按天干与六旬分组直达并附本组篇目导航，118 处内部跳转链接全部保留，目录附原书 PDF 页码对照。
+  - 下载：[GitHub Release 下载 EPUB](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [仓库内直接下载](downloads/ditiansui-supplement.epub)
+
+仓库的 Markdown 目录按页收录全书原版（固定版式），由章节入口跳转阅读。PDF 与 EPUB 均完整免费，无需登录即可下载。
+
+EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books（图书）、Kindle（发送至 Kindle）、Calibre 或任意支持 EPUB 3 的阅读器阅读。
 
 检验下载文件可使用 [SHA-256](SHA256SUMS.txt)。修订情况见 [版本记录](CHANGELOG.md)。
 
@@ -136,7 +142,7 @@ PDF 保留原书版式、书签和页码。仓库的 Markdown 目录按页收录
 
 书末「典籍校读与检索入口」列《滴天髓阐微》《三命通会》等参考文本，并说明电子转录和版本校勘的范围。
 
-推荐引用格式：曹雪松，《滴天髓补充》，v1.0.0，章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0)。
+推荐引用格式：曹雪松，《滴天髓补充》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0)。
 
 ## 作者其他著作
 
