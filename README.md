@@ -1,13 +1,23 @@
 # 滴天髓补充
 
 **理论阐发、经典命例与六维审盘图谱**  
-曹雪松 著 · 扩充研习版
+阿松 著 · 扩充研习版
 
 [在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.pdf) · [下载 EPUB](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.1.0/ditiansui-supplement.epub) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
 
 <img src="cover.png" width="196" alt="滴天髓补充原稿首页">
 
 从阴阳干支、月令、调候、格局、岁运与典籍命例入手，整理作者的六维联立审盘法。理论十卷之后附月令、运柱和日时三部研习图谱，以及原札记、研究记录表和校读入口。
+
+> **补古人之未言，校旧书之未明，立新时代之子平正法。**
+>
+> 徐子平、刘伯温、万民英、沈孝瞻、任铁樵诸位先贤，论五行生克、衰旺清浊、调候制化，已是登峰造极；后学治艺，首在尊古敬典，绝不狂妄轻古。
+>
+> 然先贤生于明清农耕科举之世，其眼前之婚嫁年纪、寿元长短、功名路径、男女位分与车马疆域，与今日下元九紫离火之新时代早已天翻地覆。古书中诸多精微关窍——婚期早晚的精准分界、青壮早运与迟暮晚运的悬殊分量、当代女性自立功业与清福婚姻的双轨并参、千里迁徙主动补偏调候的应变之法——或为先贤时代所限未曾亲见，或于篇中一笔带过而未写透。后人若不知因时通变，执两百年前的旧历陈说硬套今人，推演便难免刻舟求剑、十断九偏。
+>
+> 故治子平之学，当守住古典子平最硬核的干支铁骨，以阴阳生克之定法为根，以今世人事之实征为镜：既不失古法之正，亦不拘旧章之泥，将先贤未写明白之义与新时代生发之命理新章，逐条考校明白、一一补进正统法脉。所谓进步，不在惊世骇俗之辞，而在每一次推演都多一分经得起现实检验的扎实与明白。
+>
+> —— 阿松
 
 ## 创作缘起
 
@@ -142,7 +152,7 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 书末「典籍校读与检索入口」列《滴天髓阐微》《三命通会》等参考文本，并说明电子转录和版本校勘的范围。
 
-推荐引用格式：曹雪松，《滴天髓补充》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0)。
+推荐引用格式：阿松，《滴天髓补充》，v1.1.0（PDF 页码与 v1.0.0 一致），章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.1.0)。
 
 ## 作者其他著作
 
@@ -154,12 +164,35 @@ EPUB 使用提示：下载 EPUB 文件后，可导入微信读书、Apple Books�
 
 收藏、分享官方链接，或提交有页码的勘误，都是对本书的支持。
 
+## 赞赏作者（自愿）
+
+两本书的在线阅读、PDF 定稿与 EPUB 电子书始终完整免费开放，不设任何阅读或下载门槛。若这些校读与整理对你的研习有所助益，欢迎通过下方任一方式自愿赞赏作者阿松，支持后续的考校、修订与新作写作。
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <strong>微信支付 · 赞赏</strong><br>
+      <img src="assets/wechat.jpg" width="240" alt="阿松 微信赞赏收款码"><br>
+      <sub>微信「扫一扫」· 收款昵称：Snowpine</sub>
+    </td>
+    <td align="center" width="50%">
+      <strong>支付宝 · 赞赏</strong><br>
+      <img src="assets/alipay.jpg" width="240" alt="阿松 支付宝赞赏收款码"><br>
+      <sub>支付宝「扫一扫」· 收款昵称：**松</sub>
+    </td>
+  </tr>
+</table>
+
+电脑端请直接用手机微信或支付宝「扫一扫」；若正在手机上浏览，可长按上方收款码图片识别，或保存/截图后在对应 App 的「扫一扫」中从相册选取图片识别。赞赏金额由你随心自定，无任何固定档位。
+
+**致谢**：每一份认可与心意，作者都会认真收下。无论是一次赞赏、一次分享官方链接、一条有页码的勘误，还是安静地读完一本书，都是对原创易学研究的珍惜与支持。在此先道一声：感谢有你。
+
 ## 版权
 
-见[作品版权声明](COPYRIGHT.md)。
+作者笔名：**阿松**（定稿文本原署名曹雪松）。见[作品版权声明](COPYRIGHT.md)。
 
 ## English introduction
 
-**A Supplement to Di Tian Sui** · Cao Xuesong
+**A Supplement to Di Tian Sui** · A Song
 
 A Chinese-language study companion on traditional Ziping (Bazi) reasoning. Ten theoretical volumes cover topics such as seasonality, chart structure, and the author’s six-dimensional review method. Classical cases are distinguished from the three rule-based teaching atlases, which are designed for study and reference.
