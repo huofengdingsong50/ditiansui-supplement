@@ -3,7 +3,7 @@
 **理论阐发、经典命例与六维审盘图谱**  
 曹雪松 著 · 扩充研习版
 
-[在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [免费下载 PDF](downloads/ditiansui-supplement.pdf) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
+[在线阅读](https://kuyakimtrading-a11y.github.io/ditiansui-supplement/read.html) · [免费下载 PDF](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/download/v1.0.0/ditiansui-supplement.pdf) · [书稿目录](#书稿目录) · [历史版本](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases) · [反馈勘误](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/issues/new/choose)
 
 <img src="cover.png" width="196" alt="滴天髓补充原稿首页">
 
@@ -136,7 +136,7 @@ PDF 保留原书版式、书签和页码。仓库的 Markdown 目录按页收录
 
 书末「典籍校读与检索入口」列《滴天髓阐微》《三命通会》等参考文本，并说明电子转录和版本校勘的范围。
 
-推荐引用格式：曹雪松，《滴天髓补充》，v1.0.0，章节或 PDF 页码，https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0。
+推荐引用格式：曹雪松，《滴天髓补充》，v1.0.0，章节或 PDF 页码，[版本链接](https://github.com/kuyakimtrading-a11y/ditiansui-supplement/releases/tag/v1.0.0)。
 
 ## 作者其他著作
 
